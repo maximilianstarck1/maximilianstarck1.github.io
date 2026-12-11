@@ -1,0 +1,110 @@
+/* Farben und Schriften: hier kannst du alles zentral ändern */
+:root {
+  --hintergrund: #faf8f5;
+  --text: #222;
+  --grau: #6b6b6b;
+  --akzent: #8a6a4a;
+  --linie: #e6e1da;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--hintergrund);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+  font-size: 18px;
+  line-height: 1.65;
+}
+
+h1, h2 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: normal;
+  line-height: 1.15;
+  margin: 0 0 .6em;
+}
+h1 { font-size: clamp(3rem, 8vw, 5rem); }
+h2 { font-size: 2rem; }
+
+a { color: var(--akzent); }
+
+img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+
+/* Kopfbereich */
+.hero {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 80px 24px 64px;
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 56px;
+  align-items: center;
+}
+.hero-foto { aspect-ratio: 4 / 5; object-fit: cover; }
+.kicker {
+  margin: 0;
+  color: var(--grau);
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  font-size: .8rem;
+}
+.lead { font-size: 1.2rem; color: var(--grau); }
+
+nav { margin-top: 28px; display: flex; flex-wrap: wrap; gap: 20px; }
+nav a {
+  color: var(--text);
+  text-decoration: none;
+  border-bottom: 1px solid var(--linie);
+  padding-bottom: 2px;
+}
+nav a:hover { border-color: var(--akzent); color: var(--akzent); }
+
+/* Abschnitte */
+main section {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 64px 24px;
+  border-top: 1px solid var(--linie);
+}
+
+.zweispaltig {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 56px;
+  align-items: center;
+}
+.zweispaltig img { aspect-ratio: 4 / 5; object-fit: cover; }
+
+.schmal { max-width: 640px; margin-bottom: 32px; }
+.breit { margin-bottom: 16px; }
+
+.paar, .galerie {
+  display: grid;
+  gap: 16px;
+}
+.paar { grid-template-columns: 1fr 1fr; }
+.galerie { grid-template-columns: repeat(3, 1fr); }
+.paar img, .galerie img { aspect-ratio: 3 / 4; object-fit: cover; }
+
+/* Fusszeile */
+footer {
+  text-align: center;
+  padding: 64px 24px 48px;
+  border-top: 1px solid var(--linie);
+}
+.klein { color: var(--grau); font-size: .85rem; margin-top: 40px; }
+
+/* Handy */
+@media (max-width: 700px) {
+  body { font-size: 17px; }
+  .hero, .zweispaltig { grid-template-columns: 1fr; gap: 28px; }
+  .hero { padding-top: 40px; }
+  .galerie { grid-template-columns: 1fr 1fr; }
+  .galerie img:first-child { grid-column: span 2; aspect-ratio: 4 / 3; }
+}

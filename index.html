@@ -1,8 +1,70 @@
 <!DOCTYPE html>
-<html>
-  <head><meta charset="utf-8"><title>Meine Website</title></head>
-  <body>
-    <h1>Hallo, ich bin Maxi!</h1>
-    <p>Das ist meine erste Website.</p>
-  </body>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Maxi</title>
+  <meta name="description" content="Die persönliche Website von Maxi.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="hero">
+    <img class="hero-foto" src="images/portrait.jpg" alt="Portrait von Maxi">
+    <div>
+      <p class="kicker">Hallo, ich bin</p>
+      <h1>Maxi</h1>
+      <!-- Ersetze diesen Satz durch eine kurze Beschreibung von dir -->
+      <p class="lead">Hier steht ein kurzer Satz über mich: was ich mache und was mich interessiert.</p>
+      <nav>
+        <a href="#ueber-mich">Über mich</a>
+        <a href="#projekt">Projekt</a>
+        <a href="#momente">Momente</a>
+        <a href="#kontakt">Kontakt</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section id="ueber-mich" class="zweispaltig">
+      <img src="images/garten.jpg" alt="Maxi im Garten">
+      <div>
+        <h2>Über mich</h2>
+        <!-- Schreibe hier ein paar Sätze über dich -->
+        <p>Hier kannst du erzählen, wer du bist, woher du kommst und was du gerade machst.</p>
+        <p>Ein zweiter Absatz für Hobbys, Interessen oder Ziele.</p>
+      </div>
+    </section>
+
+    <section id="projekt">
+      <h2>Projekt</h2>
+      <!-- Beschreibe hier dein Projekt (z. B. Knurr Magenbrot) -->
+      <p class="schmal">Hier steht eine kurze Beschreibung von meinem Projekt: was wir machen, wie es angefangen hat und worauf ich stolz bin.</p>
+      <img class="breit" src="images/team.jpg" alt="Das Team am Stand">
+      <div class="paar">
+        <img src="images/kueche.jpg" alt="Maxi in der Küche">
+        <img src="images/buehne.jpg" alt="Maxi auf der Bühne">
+      </div>
+    </section>
+
+    <section id="momente">
+      <h2>Momente</h2>
+      <div class="galerie">
+        <img src="images/fest.jpg" alt="Am Fest">
+        <img src="images/feier.jpg" alt="Beim Feiern">
+        <img src="images/studio.jpg" alt="Im Fotostudio">
+      </div>
+    </section>
+
+  </main>
+
+  <footer id="kontakt">
+    <h2>Kontakt</h2>
+    <!-- Ersetze die Adresse durch deine eigene E-Mail -->
+    <p>Schreib mir gerne: <a href="mailto:deine@email.ch">deine@email.ch</a></p>
+    <p class="klein">© 2026 Maxi</p>
+  </footer>
+
+</body>
 </html>
